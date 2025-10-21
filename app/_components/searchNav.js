@@ -2,6 +2,7 @@
 import React from "react";
 import Image from "next/image";
 import HeaderSearch from "./HeaderSearch";
+import Logo from '../../public/logo.webp'
 import Link from "next/link";
 export default function SearchNav() {
   return (
@@ -9,10 +10,9 @@ export default function SearchNav() {
       <div className="w-40 sm:w-56 absolute top-1/2 left-1/2 md:static md:-translate-x-0  md:-translate-y-0 -translate-x-1/2 -translate-y-1/2 ">
         <Link href="/">
           <Image
-            src="/logo.webp"
+            src={Logo}
             alt="greensouq"
-            width={224}
-            height={224} // square just for Next.js requirement
+          // square just for Next.js requirement
             className="h-auto w-full object-contain"
           />
         </Link>
